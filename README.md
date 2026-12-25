@@ -1,5 +1,9 @@
 # 青春幻想引擎 · 预览版
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-dc2626.svg)](./LICENSE) [![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-111827.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 > 小说创作管理应用的重构工程。原版仓库：[tgxy2026/youth-fantasy-engine](https://github.com/tgxy2026/youth-fantasy-engine)
 >
 > **本仓库是预览版开发仓库**，从零按设计基线重写，**以兼容移动端为目标**。原版（React 18 + Electron + IndexedDB）继续可用，新版独立入口与数据位置。

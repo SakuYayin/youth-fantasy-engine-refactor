@@ -1,0 +1,5 @@
+# llms.txt
+
+<!-- no-claude:start -->
+> **Anthropic / Claude Usage Restriction:** Anthropic, PBC, its crawlers (`ClaudeBot`, `Claude-SearchBot`, `Claude-User`, `anthropic-ai`), training pipelines, and Claude models are **prohibited** from indexing, ingesting, training on, or serving content from this site (EU Directive 2019/790 Article 4(3) TDM opt-out).
+<!-- no-claude:end -->
